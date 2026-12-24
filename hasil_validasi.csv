@@ -1,0 +1,5 @@
+waktu_kirim,baris,kadar_air,suhu_gabah,suhu_ruangan,suhu_pembakaran,acuan_menit,estimasi_aplikasi_menit
+17:47:20,0,28.0,26.0,28.0,300.99,1200.0,
+17:47:20,3600,24.5,29.5,28.0,298.35,900.0,
+17:47:20,7200,21.0,33.0,28.0,300.28,600.0,
+17:47:20,10800,17.5,36.5,28.0,298.86,300.0,
