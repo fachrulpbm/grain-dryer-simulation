@@ -1,9 +1,9 @@
 """Kirim data pengeringan berurutan ke aplikasi Grain Dryer dan catat nilai acuannya.
 
 Contoh:
-  py validasi_mqtt_grain_dryer.py Data_Sintetis_Pengeringan_Gabah_FDM_NEW.xlsx --baris 14160,14160,14230,14350,14400 --uji
+  py validasi_mqtt_grain_dryer.py Data_Sintetis_Pengeringan_Gabah_Interpolasi_Linear.xlsx --baris 14160,14160,14230,14350,14400 --uji
       (hanya memeriksa data, tidak mengirim apa pun)
-  py validasi_mqtt_grain_dryer.py Data_Sintetis_Pengeringan_Gabah_FDM_NEW.xlsx --baris 14160,14160,14230,14350,14400
+  py validasi_mqtt_grain_dryer.py Data_Sintetis_Pengeringan_Gabah_Interpolasi_Linear.xlsx --baris 14160,14160,14230,14350,14400
       (mengirim sungguhan ke broker)
 
 Setelah tiap titik terkirim, catat estimasi yang tampil di aplikasi pada kolom
